@@ -1,0 +1,23 @@
+.select {
+  display: inline-flex;
+  position: relative;
+  align-items: center;
+  min-width: 0;
+}
+.select svg {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+select {
+  appearance: none;
+  cursor: pointer;
+  background: white;
+  padding: 7px 32px 7px 12px;
+  border: 1px solid #dce4e0;
+  border-radius: 8px;
+  color: #374f48;
+  font-size: 0.8125rem;
+  font-weight: 510;
+  max-width: 100%;
+}

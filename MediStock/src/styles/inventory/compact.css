@@ -1,0 +1,31 @@
+.medicines td:last-child {
+  width: 4%;
+  color: var(--muted);
+  text-align: right;
+}
+.modal h3 .product {
+  width: 92px;
+  height: 92px;
+}
+.compact {
+  font-size: .84rem;
+}
+.compact th, .compact td {
+  padding-inline: 9px;
+}
+.compact :is(td, th):first-child {
+  padding-left: 20px;
+}
+.compact :is(td, th):last-child {
+  padding-right: 17px;
+}
+@media (max-width: 1360px) {
+  .compact td:nth-child(2) small, .compact .wide:last-child {
+    display: none;
+  }
+}
+@media (max-width: 1230px) {
+  .compact .wide {
+    display: none;
+  }
+}

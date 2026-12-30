@@ -1,0 +1,25 @@
+@media (max-width: 840px) {
+  .overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .insights {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  }
+  .metric:nth-child(3)::before, .metric:nth-child(4)::before {
+    display: none;
+  }
+  .metric:nth-child(3) {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: auto;
+  }
+  .metric:nth-child(3) :is(span, strong) {
+    width: auto;
+    margin: 0;
+  }
+  .metric:nth-child(n+3) {
+    border-top: 1px solid var(--line);
+  }
+}

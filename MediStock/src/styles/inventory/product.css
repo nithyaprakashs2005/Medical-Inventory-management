@@ -1,0 +1,32 @@
+.product {
+  display: grid;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  border-radius: 9px;
+  background: #f5f6f5;
+  color: var(--muted);
+}
+.product > span {
+  width: 86%;
+  height: 86%;
+  background: url(../../../assets/products.jpg) no-repeat;
+  background-size: 300% 300%;
+  mix-blend-mode: multiply;
+}
+.drug {
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.medicines .drug {
+  justify-content: flex-start;
+  min-width: 175px;
+}
+.drug small, .expiry-list small {
+  display: block;
+  font-weight: 430;
+  margin-top: 3px;
+  font-size: .76rem;
+}

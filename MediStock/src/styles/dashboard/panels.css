@@ -1,0 +1,37 @@
+.primary {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+  box-shadow: 0 2px 4px #174a381c;
+}
+.primary:hover:not(:disabled) {
+  background: #005140;
+  border-color: #005140;
+}
+
+.panel {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  box-shadow:
+    0 2px 5px #16315d04,
+    0 1px 2px #26395e03;
+  min-width: 0;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  overflow: hidden;
+}
+.metric {
+  display: block;
+  padding: 22px clamp(10px, 1.45vw, 30px);
+  text-align: left;
+  position: relative;
+}
+.metric + .metric::before {
+  content: "";
+  position: absolute;
+  inset: 22% auto 22% 0;
+  border-left: 1px solid var(--line);
+}

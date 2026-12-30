@@ -1,0 +1,26 @@
+.quick-values {
+  display: flex;
+  gap: 5px;
+  margin-top: 6px;
+}
+.quick-values button {
+  flex: 1;
+  min-height: 31px;
+  font-size: .8rem;
+  font-weight: 560;
+  color: #405950;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: #f7f9f8;
+}
+.quick-values button:is(:hover:not(:disabled),[aria-pressed=true]) {
+  border-color: #81c2ad;
+  background: #e3f6ee;
+  color: var(--green);
+}
+.formgrid label, .formgrid > div, .modal select {
+  min-width: 0;
+}
+.formgrid input[type=date] {
+  max-width: 100%;
+}

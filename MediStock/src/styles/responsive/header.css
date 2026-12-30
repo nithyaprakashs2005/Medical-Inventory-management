@@ -1,0 +1,33 @@
+@media (max-width: 600px) {
+  :root {
+    --pad: 15px;
+    --gap: 12px;
+  }
+  header {
+    height: 62px;
+    gap: 10px;
+  }
+  .profile {
+    padding: 0;
+    border: 0;
+  }
+  .avatar {
+    width: 34px;
+    height: 34px;
+    font-size: 0.8125rem;
+  }
+  .search {
+    padding: 0 8px;
+    gap: 6px;
+    height: 37px;
+  }
+  .search input {
+    font-size: 0.82rem;
+  }
+  .search svg {
+    width: 17px;
+  }
+  kbd {
+    display: none;
+  }
+}

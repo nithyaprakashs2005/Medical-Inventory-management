@@ -1,0 +1,29 @@
+@media (max-width: 850px) {
+  .login-page {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    padding: 14px;
+  }
+  .showcase {
+    margin: 0 auto;
+    width: min(100%, 490px);
+    height: clamp(110px, 18dvh, 185px);
+    grid-row: 1;
+    border-radius: 16px;
+  }
+  .showcase img {
+    object-position: 50% 41%;
+  }
+  .showcase::after, .caption {
+    display: none;
+  }
+  .access {
+    margin: 0 auto;
+    width: min(100%, 440px);
+    padding: 26px 14px 6px;
+    gap: 26px;
+  }
+  .copyright {
+    text-align: center;
+  }
+}

@@ -1,0 +1,23 @@
+dialog {
+  border: 0;
+  border-radius: 18px;
+  color: var(--ink);
+  padding: 0;
+  box-shadow: 0 16px 64px #1727412e;
+  width: min(510px, 94vw);
+  max-height: 92dvh;
+}
+dialog::backdrop,
+.shade {
+  background: #17274163;
+}
+.modal {
+  padding: 26px;
+}
+.modal h2 {
+  font-size: 1.325rem;
+}
+.modal h3 {
+  margin-top: 20px;
+  font-size: 1.1rem;
+}

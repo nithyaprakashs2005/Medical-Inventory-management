@@ -1,0 +1,29 @@
+.movement {
+  --sold: #f49b56;
+  --purchased: #14856b;
+}
+.movement select {
+  font-size: .75rem;
+  padding-block: 6px;
+}
+.legend {
+  color: var(--muted);
+  font-size: .76rem;
+  margin: 17px 0 22px;
+}
+.legend span {
+  gap: 6px;
+}
+.legend span:last-child {
+  margin-right: auto;
+}
+.legend span::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: var(--purchased);
+}
+.legend span:last-child::before, .bars i + i {
+  background: var(--sold);
+}

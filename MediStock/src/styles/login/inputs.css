@@ -1,0 +1,36 @@
+.input-box {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding-inline: 15px 6px;
+  border: 1px solid #cfd7d5;
+  border-radius: 10px;
+  color: #76837f;
+  box-shadow: 0 2px 4px #102e2405;
+}
+.input-box:focus-within {
+  border-color: var(--green);
+  color: var(--green);
+  box-shadow: 0 0 0 3px #00856b16;
+}
+.input-box input {
+  width: 100%;
+  height: 50px;
+  font-size: 0.94rem;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  padding: 0;
+  min-width: 0;
+  outline: none;
+}
+.input-box input::placeholder {
+  color: #88938f;
+}
+.input-box button {
+  height: 40px;
+  flex: 0 0 40px;
+}
+.input-box button:hover {
+  color: var(--green);
+}

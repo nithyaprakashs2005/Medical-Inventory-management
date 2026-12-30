@@ -1,0 +1,37 @@
+@media (max-width: 720px) {
+  .medicines .wide, .medicines:not(.compact) td:nth-child(3) small {
+    display: none;
+  }
+  .medicines .drug {
+    min-width: 0;
+    gap: 7px;
+  }
+  .medicines .product {
+    width: 36px;
+    height: 36px;
+  }
+  .medicines {
+    font-size: .78rem;
+  }
+  .medicines .drug small {
+    font-size: .68rem;
+  }
+  .medicines .badge {
+    padding: 4px 6px;
+    font-size: .68rem;
+    gap: 4px;
+  }
+  table.medicines :is(th,td) {
+    padding-inline: 5px;
+  }
+  table.medicines :is(th,td):first-child {
+    padding-left: 10px;
+  }
+  .medicines :is(th,td):nth-last-child(2) {
+    text-align: center;
+    padding-right: 10px;
+  }
+  .demo-note {
+    font-size: .74rem;
+  }
+}

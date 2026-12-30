@@ -1,0 +1,35 @@
+.chart {
+  height: 135px;
+  display: flex;
+  margin-left: 32px;
+  position: relative;
+  background: linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 100% 33.333%;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 26px;
+}
+.scale {
+  position: absolute;
+  right: calc(100% + 7px);
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: end;
+  font-size: .68rem;
+  color: var(--muted);
+  line-height: 0;
+}
+.bars {
+  display: flex;
+  flex: 1;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+  gap: 6%;
+}
+.bars i {
+  width: 26%;
+  max-width: 16px;
+  background: var(--purchased);
+  border-radius: 3px 3px 0 0;
+}

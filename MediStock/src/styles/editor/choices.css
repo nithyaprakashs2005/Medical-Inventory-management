@@ -1,0 +1,28 @@
+.choices button {
+  display: flex;
+  width: 100%;
+  padding: 8px;
+  gap: 10px;
+  justify-content: flex-start;
+  font-size: .88rem;
+  font-weight: 570;
+  border-radius: 6px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.choices button:is(:hover,[aria-selected=true]) {
+  background: #e8f6ef;
+}
+.choices .product {
+  width: 35px;
+  height: 35px;
+}
+.choices small {
+  display: block;
+  font-size: .76rem;
+  font-weight: 430;
+}
+.choices button > small {
+  margin-left: auto;
+  flex: none;
+}

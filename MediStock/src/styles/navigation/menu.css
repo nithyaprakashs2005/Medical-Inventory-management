@@ -1,0 +1,33 @@
+nav h4:not(:first-child) {
+  margin-top: 32px;
+}
+nav button {
+  width: 100%;
+  justify-content: flex-start;
+  gap: 14px;
+  font-size: 0.94rem;
+  padding: 13px 15px;
+  font-weight: 520;
+  border-radius: 9px;
+  color: #d2e3de;
+  margin: 2px 0;
+}
+nav button:hover {
+  background: #ffffff0e;
+  color: white;
+}
+nav button.active {
+  background: #246153;
+  color: white;
+  font-weight: 650;
+}
+.count {
+  margin-left: auto;
+  font-size: 0.75rem;
+  background: #ffb078;
+  color: #4a2103;
+  min-width: 25px;
+  border-radius: 6px;
+  padding: 2px 4px;
+  font-weight: 650;
+}

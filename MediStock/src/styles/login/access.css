@@ -1,0 +1,33 @@
+/* Account access */
+.loading {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+}
+.login-page {
+  background: white;
+  min-height: 100dvh;
+  max-width: none;
+  padding: 0;
+  gap: 0;
+  grid-template-columns: 49% 51%;
+}
+.access {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+  padding: clamp(28px, 5vh, 64px) clamp(36px, 4.3vw, 90px) 30px;
+  gap: 44px;
+}
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.62rem;
+  font-weight: 740;
+  letter-spacing: -1.25px;
+  color: #102f2b;
+}
+.wordmark img {
+  width: 37px;
+}

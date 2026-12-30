@@ -1,0 +1,28 @@
+.login-panel .btn {
+  width: 100%;
+  min-height: 51px;
+  font-size: 0.96rem;
+  font-weight: 590;
+  border-radius: 10px;
+  gap: 11px;
+}
+.login-panel .primary {
+  margin-top: 5px;
+}
+.try {
+  border-color: #cfd7d5;
+}
+.separator {
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 21px 0;
+  font-size: 0.85rem;
+}
+.separator::before, .separator::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}

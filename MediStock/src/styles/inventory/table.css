@@ -1,0 +1,39 @@
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  white-space: nowrap;
+  color: #465952;
+  font-size: 0.875rem;
+}
+th,
+td {
+  border-top: 1px solid #eaf0ed;
+  padding: 11px 13px;
+}
+th {
+  background: #f8faf9;
+  color: #62726c;
+  font-size: 0.8125rem;
+  font-weight: 570;
+  padding-block: 12px;
+}
+td:first-child,
+th:first-child {
+  padding-left: 22px;
+}
+td:last-child,
+th:last-child {
+  text-align: center;
+  padding-right: 22px;
+  width: 7%;
+}
+td b,
+.drug {
+  color: #203b34;
+  font-weight: 570;
+}
+tr:has(.drug):hover {
+  background: #f4faf7;
+  cursor: pointer;
+}

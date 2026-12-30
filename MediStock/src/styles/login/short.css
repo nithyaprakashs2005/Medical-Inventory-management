@@ -1,0 +1,16 @@
+@media (max-height: 780px) {
+  .access {
+    padding-block: 24px;
+    gap: 24px;
+  }
+  .login-panel form {
+    margin-top: 24px;
+    gap: 16px;
+  }
+  .login-panel .switch, .separator {
+    margin-block: 16px 0;
+  }
+  .separator {
+    margin-bottom: 16px;
+  }
+}

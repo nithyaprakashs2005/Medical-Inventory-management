@@ -1,0 +1,25 @@
+@media (max-width: 1220px) {
+  .metric span {
+    font-size: .81rem;
+    gap: 5px;
+  }
+  .metric {
+    padding-inline: 11px;
+  }
+  :root {
+    --gap: 16px;
+    --pad: 22px;
+    --side: 205px;
+  }
+  td,
+  th {
+    padding-inline: 9px;
+  }
+  .brand .wordmark {
+    font-size: 1.3rem;
+  }
+  nav button {
+    gap: 10px;
+    padding: 12px 10px;
+  }
+}

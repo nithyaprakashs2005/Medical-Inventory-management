@@ -1,0 +1,22 @@
+.more {
+  width: 33px;
+  height: 31px;
+  border-radius: 7px;
+  color: #62776e;
+}
+.empty {
+  padding: 36px;
+  text-align: center;
+  color: var(--muted);
+}
+.pagination {
+  border-top: 1px solid var(--line);
+  padding: 15px 22px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.pagination button {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 6px 10px;
+}

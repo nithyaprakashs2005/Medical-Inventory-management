@@ -1,0 +1,27 @@
+.list {
+  overflow: hidden;
+}
+.listhead {
+  padding: 19px 22px 17px;
+}
+.link {
+  color: var(--green);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.link:hover {
+  text-decoration: underline;
+}
+.list p,
+.summary {
+  padding: 0 22px 18px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.summary strong {
+  margin-left: 6px;
+  color: var(--ink);
+}
+.scroll {
+  overflow-x: auto;
+}

@@ -1,0 +1,36 @@
+.demo-note {
+  padding: 8px var(--pad);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: .82rem;
+  background: #dcf2e9;
+  color: #265a49;
+}
+.demo-note b {
+  margin-right: 6px;
+}
+.demo-note button {
+  white-space: nowrap;
+  font-size: inherit;
+}
+.overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(310px, 33%);
+  align-items: start;
+  gap: var(--gap);
+}
+.directory, .insights {
+  min-width: 0;
+}
+.insights {
+  display: grid;
+  gap: var(--gap);
+}
+.insights section {
+  padding: 20px;
+}
+.link {
+  gap: 7px;
+}

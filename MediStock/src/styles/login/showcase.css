@@ -1,0 +1,30 @@
+.showcase {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: end;
+  overflow: hidden;
+  margin: 20px 20px 20px 0;
+  border-radius: 26px;
+  background: #254238;
+  color: white;
+}
+.showcase img, .showcase::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 45%;
+  z-index: -2;
+  opacity: 0;
+  transition: opacity .4s;
+}
+.showcase img.visible, .showcase::after {
+  opacity: 1;
+}
+.showcase::after {
+  content: "";
+  background: linear-gradient(transparent 39%, #06221c18 51%, #052821cb 78%, #052821ea);
+  z-index: -1;
+}

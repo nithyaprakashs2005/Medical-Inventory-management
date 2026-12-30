@@ -1,0 +1,18 @@
+.caption {
+  width: 100%;
+  padding: 0 clamp(30px, 4vw, 80px) clamp(30px, 5vh, 64px);
+}
+.caption h2 {
+  font-size: clamp(1.8rem, 2.85vw, 3.65rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.caption p {
+  font-size: clamp(1rem, 1.2vw, 1.32rem);
+  max-width: 27em;
+  margin-top: 13px;
+  line-height: 1.55;
+  color: #f1faf7;
+}

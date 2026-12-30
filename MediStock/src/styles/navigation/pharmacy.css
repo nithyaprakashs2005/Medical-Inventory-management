@@ -1,0 +1,30 @@
+.pharmacy {
+  margin: auto 8% 26px;
+  flex-direction: column;
+  gap: 4px;
+  overflow-wrap: anywhere;
+  flex-shrink: 0;
+}
+.pharmacy strong {
+  max-width: 100%;
+  font-size: 0.96rem;
+  font-weight: 670;
+}
+.pharmacy span {
+  max-width: 100%;
+  gap: 4px;
+  font-size: 0.8125rem;
+  color: #bed6ce;
+}
+.workspace {
+  margin-left: var(--side);
+}
+header {
+  height: 76px;
+  background: white;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--pad);
+  gap: 20px;
+}

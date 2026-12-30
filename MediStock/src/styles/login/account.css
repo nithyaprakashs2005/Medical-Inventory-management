@@ -1,0 +1,19 @@
+.login-panel .switch {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 0.91rem;
+}
+.switch .link {
+  font-size: inherit;
+  margin-left: 2px;
+}
+.copyright {
+  color: #75817e;
+}
+.offline {
+  margin-top: 20px;
+}
+.offline p[role="alert"] {
+  margin-bottom: 16px;
+  color: #ae341b;
+}

@@ -1,0 +1,18 @@
+.amount {
+  padding: 14px;
+  background: #f1f7f4;
+  border-radius: 10px;
+}
+footer {
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+.danger,
+[role="alert"] {
+  color: #cc2938;
+}
+.red,
+.red:hover:not(:disabled) {
+  background: #cf3446;
+  border-color: #cf3446;
+}

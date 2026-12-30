@@ -1,0 +1,33 @@
+.slide-controls {
+  margin-top: clamp(26px, 5vh, 64px);
+}
+.slide-controls .row:first-child {
+  gap: 7px;
+}
+.slide-controls .row:first-child button {
+  height: 36px;
+  width: 30px;
+}
+.slide-controls .row:first-child button::before {
+  content: "";
+  width: 100%;
+  height: 4px;
+  background: #ffffff60;
+  border-radius: 3px;
+}
+.slide-controls .row:first-child button:is([aria-current=true], :hover)::before {
+  background: white;
+}
+.slide-controls .row:last-child button {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  border: 1px solid #ffffff99;
+}
+.slide-controls .row:last-child button:hover {
+  background: white;
+  color: var(--green);
+}
+.slide-controls .row:last-child button:first-child svg {
+  transform: rotate(180deg);
+}

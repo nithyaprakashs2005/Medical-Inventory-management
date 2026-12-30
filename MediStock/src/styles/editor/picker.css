@@ -1,0 +1,32 @@
+.picker {
+  position: relative;
+}
+.picker input {
+  padding-right: 44px;
+  text-overflow: ellipsis;
+}
+.pick-toggle {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 42px;
+  height: 43px;
+}
+.choices {
+  position: absolute;
+  z-index: 1;
+  top: calc(100% + 5px);
+  width: 100%;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 10px;
+  padding: 4px;
+  box-shadow: 0 8px 22px #103d3526;
+  max-height: min(236px, 35dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.choices > small {
+  display: block;
+  padding: 12px;
+}

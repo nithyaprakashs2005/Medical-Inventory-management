@@ -1,0 +1,25 @@
+@media (max-width: 375px) {
+  .medicines .product {
+    width: 29px;
+    height: 29px;
+  }
+  .medicines .drug {
+    gap: 5px;
+    font-size: .74rem;
+  }
+  .medicines .badge::before {
+    display: none;
+  }
+  .metric svg {
+    display: none;
+  }
+  .insights section {
+    padding: 14px;
+  }
+  .login-panel .switch {
+    font-size: .82rem;
+  }
+  .formgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,22 @@
+.login-panel {
+  width: min(408px, 100%);
+  margin: auto;
+}
+.login-panel h1 {
+  font-size: clamp(2.05rem, 3.15vw, 3rem);
+  font-weight: 680;
+  letter-spacing: -0.053em;
+}
+.login-panel p {
+  color: #63706e;
+  margin-top: 10px;
+  letter-spacing: -0.015em;
+}
+.login-panel form {
+  margin-top: 33px;
+  gap: 22px;
+}
+.login-panel label {
+  font-weight: 600;
+  margin-bottom: 8px;
+}

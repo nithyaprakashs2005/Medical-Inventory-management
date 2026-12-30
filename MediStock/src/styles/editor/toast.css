@@ -1,0 +1,21 @@
+.toast {
+  position: fixed;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 6;
+  padding: 14px 18px;
+  background: #133d34;
+  color: white;
+  box-shadow: 0 6px 18px #22365426;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: max-content;
+  max-width: 92vw;
+}
+.toast.error {
+  background: #a62232;
+}

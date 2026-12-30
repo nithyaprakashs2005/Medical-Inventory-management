@@ -1,0 +1,38 @@
+aside {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--side);
+  z-index: 4;
+  background: #103d35;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+.brand {
+  font-size: 1.48rem;
+  font-weight: 760;
+  letter-spacing: -1px;
+  min-height: 76px;
+  justify-content: flex-start;
+  padding-left: 11%;
+}
+.brand .wordmark {
+  font-size: 1.42rem;
+  color: white;
+}
+.brand img {
+  width: 31px;
+  filter: brightness(1.24);
+}
+nav {
+  padding: 0 7% 26px;
+}
+nav h4 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #9cc2b7;
+  font-weight: 630;
+  letter-spacing: 1.15px;
+  margin: 26px 0 13px 15px;
+}

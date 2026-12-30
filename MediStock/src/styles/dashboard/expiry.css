@@ -1,0 +1,28 @@
+.expiry-list button.between {
+  width: 100%;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: .87rem;
+  text-align: left;
+  font-weight: 560;
+  overflow-wrap: anywhere;
+}
+.expiry-list button.between:hover {
+  color: var(--green);
+}
+.expiry-list button:last-child {
+  border: 0;
+  padding-bottom: 0;
+}
+.expiry-list time {
+  white-space: nowrap;
+  font-size: .8rem;
+  color: #b74233;
+}
+.expiry-list p {
+  color: var(--muted);
+  font-size: .9rem;
+}
+.expiry-list > div {
+  margin-bottom: 10px;
+}

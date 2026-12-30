@@ -1,0 +1,26 @@
+.entry-start {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 13px;
+  padding: 24px 18px;
+}
+.list .entry-start {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(32px, 8vh, 96px);
+}
+.entry-start > svg, .entry-start a, .copied {
+  color: var(--green);
+}
+.entry-start h3 {
+  margin: 0;
+}
+.entry-start p {
+  padding: 0;
+  max-width: 370px;
+  line-height: 1.6;
+}
+.entry-start small {
+  margin-top: 8px;
+  max-width: 300px;
+}

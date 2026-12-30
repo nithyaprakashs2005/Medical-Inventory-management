@@ -1,0 +1,20 @@
+.modal p,
+dl {
+  font-size: 0.94rem;
+  color: var(--muted);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+dl {
+  margin: 20px 0;
+}
+dl div {
+  padding: 7px 0;
+  border-top: 1px solid var(--line);
+}
+dd {
+  color: var(--ink);
+  font-weight: 560;
+  max-width: 65%;
+  text-align: right;
+}

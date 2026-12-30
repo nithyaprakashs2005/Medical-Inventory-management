@@ -1,0 +1,25 @@
+@media (max-width: 850px) {
+  .login-panel form {
+    margin-top: 24px;
+    gap: 16px;
+  }
+  .login-panel p, .login-panel .btn {
+    font-size: 0.9rem;
+  }
+  .login-panel .switch {
+    margin-top: 21px;
+  }
+  .wordmark {
+    font-size: 1.34rem;
+  }
+  .wordmark img {
+    width: 30px;
+  }
+  .input-box input {
+    font-size: 1rem;
+    height: 46px;
+  }
+  .separator {
+    margin-block: 15px;
+  }
+}

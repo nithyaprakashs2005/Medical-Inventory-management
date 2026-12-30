@@ -1,0 +1,27 @@
+h1,
+h2,
+h3,
+h4,
+p,
+dl,
+dd {
+  margin: 0;
+}
+h1 {
+  font-size: 1.82rem;
+  line-height: 1.22;
+  letter-spacing: -1px;
+  font-weight: 710;
+}
+h2 {
+  font-size: 1.125rem;
+  letter-spacing: -0.45px;
+  font-weight: 660;
+}
+small {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+b {
+  font-weight: 600;
+}

@@ -1,0 +1,20 @@
+.row,
+.between,
+.date,
+.legend,
+.legend span,
+.search,
+.drug,
+.profile,
+.pharmacy span,
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.between {
+  justify-content: space-between;
+}
+.wrap {
+  flex-wrap: wrap;
+}

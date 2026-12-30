@@ -1,0 +1,12 @@
+@media (max-width: 840px) {
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .metric {
+    padding: 14px 21px;
+  }
+  .user,
+  .profile > svg {
+    display: none;
+  }
+}

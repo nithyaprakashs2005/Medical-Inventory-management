@@ -1,0 +1,26 @@
+@media (max-width: 1060px) {
+  :root {
+    --side: 0px;
+  }
+  aside {
+    width: 230px;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform 0.18s, visibility 0.18s;
+  }
+  aside.show {
+    transform: none;
+    visibility: visible;
+  }
+  .mobile {
+    display: flex;
+  }
+  .shade {
+    position: fixed;
+    inset: 0;
+    z-index: 3;
+  }
+  header {
+    height: 68px;
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 96">
+<defs>
+<linearGradient id="b"><stop stop-color="#9dc9ff"/><stop offset=".33" stop-color="#74b2ff"/><stop offset=".75" stop-color="#448afb"/><stop offset="1" stop-color="#2567e5"/></linearGradient>
+<linearGradient id="l"><stop stop-color="#c4dfff"/><stop offset=".25" stop-color="#f4faff"/><stop offset=".72" stop-color="#edf6ff"/><stop offset="1" stop-color="#b1d5ff"/></linearGradient>
+<linearGradient id="c" x2=".2" y2="1"><stop stop-color="#82baff"/><stop offset="1" stop-color="#2060e6"/></linearGradient>
+</defs>
+<ellipse cx="51" cy="85" rx="42" ry="6" fill="#d8e8ff"/>
+<g transform="rotate(-9 43 49)">
+<path d="M25 20H61V29Q70 33 70 40V76Q70 85 43 85T16 76V40Q16 33 25 29Z" fill="url(#b)"/>
+<path d="M16 38Q43 45 70 38V73Q44 80 16 73Z" fill="url(#l)"/>
+<path fill="#3e86fa" d="M39 47H48V55H56V64H48V72H39V64H31V55H39Z"/>
+<path fill="url(#c)" d="M21 11H65V23Q43 30 21 23Z"/>
+<ellipse cx="43" cy="11" rx="22" ry="4" fill="#9bcbff"/>
+<path d="M25 14V23M29 15V24M33 16V25M37 16V25M41 16V25M45 16V25M49 16V25M53 16V25M57 15V24M61 14V23" fill="none" stroke="#1a64e7" opacity=".48" stroke-width="1.6"/>
+</g>
+<g transform="rotate(40 75 66)"><rect x="65" y="45" width="20" height="43" rx="10" fill="url(#l)" stroke="#92bbff"/><path fill="url(#b)" d="M65 66V55A10 10 0 0 1 85 55V66Z"/><path d="M69 59V55Q69 51 72 50" stroke="white" opacity=".65" stroke-width="2.5" stroke-linecap="round" fill="none"/></g>
+</svg>
